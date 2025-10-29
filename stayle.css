@@ -1,0 +1,1255 @@
+*{
+    margin:0;
+    padding:0;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+ 
+
+
+/* START Header Section */
+.Navbar{
+    display:flex;    
+}
+.Navbar .M1 img{
+    width:95px;
+    margin-left:200px;
+    margin-top:15px;
+}
+.Navbar .M2 p {
+    margin-left:10px;
+    margin-top:30px;
+    font-size:30px;
+    color:#354056;
+}
+/* END Header Section */
+
+
+/* START Banner Section */
+.header {
+   background-image:url(imge/headerbg.png);
+   background-repeat:no-repeat;
+   background-size:cover;
+   background-position:center;
+   height:800px;
+   margin-top:15px;
+}
+.header .D1 h1 {
+    text-align:center;
+    color:#fff;
+    font-size:110px;
+    padding-top:200px;
+}
+.header .D1 hr {
+    text-align:center;
+    width:650px;
+    height:2px;
+    margin-left:520px;
+    background-color:#42a8ff;
+    border:none;
+}
+.header .D1 p {
+    text-align:center;
+    margin-top:35px;
+    font-size:25px;
+    color:#fff;
+    
+}
+.header .D1 a{
+    margin-left:750px;
+    margin-top:55px;
+    border:solid 2px #42a8ff ;
+    display: inline-block;
+    padding: 14px 26px;
+    color:#ffffff;
+    font-size:15px;
+    text-decoration: none;  
+}
+/* END Banner Section */
+
+
+
+/* START Desing Section */
+.Banner-Section{
+    background-color:#f6f9f9;
+    padding-bottom:90px;
+}
+.Banner-Section .E1 h1{
+   color:#353f55;
+    text-align:center;
+    margin-left:330px;
+    padding-top:60px;
+    width:950px;
+}
+.Banner-Section .E2 p{
+   color:#9e9e9e;
+    text-align:center;
+    margin-left:330px;
+    margin-top:27px;
+    width:930px;
+}
+/* END Desing Section */
+
+
+
+/* START Feares Section */
+.Desing-Section{
+    display: flex;
+    margin-left:150px;
+    margin-top: 66px;
+    padding-bottom:66px;
+}
+.Desing-Section .lan {
+    width:300px;
+    margin-left:90px;
+}
+.Desing-Section .lan img{
+    border-radius:5px;
+    width:80px;
+    margin-left:110px;
+}
+
+.Desing-Section .lan h3{
+    text-align: center;
+    margin-top:18px;
+    color:#2b354b;
+} 
+.Desing-Section .lan p{
+    text-align: center;
+    margin-top:10px;
+    color:#9c9c9c;
+} 
+/* END Feares Section */
+
+
+
+/* START Showcase Section  */
+.Feares-Section{
+    background-color:#f6f9f9;
+    padding-bottom:100px;
+}
+.Feares-Section .tex{
+    text-align:center;
+    padding-top:66px;
+    padding-bottom:66px;
+}
+.Feares-Section .tex h1{
+    color:#364056;
+    font-size:33px;
+}
+.Feares-Section .tex p{
+    color: #a5a5a5;
+    margin-top:14px;
+}
+.Feares-Section .phot {
+    display:grid;
+    grid-template-columns:auto auto auto;
+    justify-content:center;
+    align-content: center;
+    gap:20px;
+}
+.Feares-Section .phot .img-1{
+    width:360px;
+    height:260px;
+    background-image: url(imge/image1.jpg); 
+    background-size:cover;
+}
+.Feares-Section .phot .img-1:hover{  
+    border-radius:7px;
+    background:linear-gradient(#2cadf8cf ,#44a5a1c0  ,#3a2cf886 ), url(imge/image1.jpg); 
+    background-size:cover; 
+}
+.Feares-Section .phot .img-2{
+    width: 360px;
+    height:260px;
+    background-image: url(imge/image2.jpg); 
+    background-size:cover;
+}
+.Feares-Section .phot .img-2:hover{
+    border-radius:7px;
+    background:linear-gradient(#2cadf8cf ,#44a5a1c0  ,#3a2cf886 ), url(imge/image2.jpg); 
+    background-size:cover; 
+}
+.Feares-Section .phot .img-3{
+    width: 360px;
+    height:260px;
+    background-image: url(imge/image3.jpg); 
+    background-size:cover;
+}
+.Feares-Section .phot .img-3:hover{
+    border-radius:7px;
+    background:linear-gradient(#2cadf8cf ,#44a5a1c0  ,#3a2cf886 ), url(imge/image3.jpg); 
+    background-size:cover; 
+}
+.Feares-Section .phot .img-4{
+    width: 360px;
+    height:260px;
+    background-image: url(imge/image4.jpg); 
+    background-size:cover;
+}
+.Feares-Section .phot .img-4:hover{
+    border-radius:7px;
+    background:linear-gradient(#2cadf8cf ,#44a5a1c0  ,#3a2cf886 ), url(imge/image4.jpg); 
+    background-size:cover; 
+}
+.Feares-Section .phot .img-5{
+    width: 360px;
+    height:260px;
+    background-image: url(imge/image5.jpg); 
+    background-size:cover;
+}
+.Feares-Section .phot .img-5:hover{
+    border-radius:7px;
+    background:linear-gradient(#2cadf8cf ,#44a5a1c0  ,#3a2cf886 ), url(imge/image5.jpg); 
+    background-size:cover; 
+}
+.Feares-Section .phot .img-6{
+    width: 360px;
+    height:260px;
+    background-image: url(imge/image6.jpg); 
+    background-size:cover;
+}
+.Feares-Section .phot .img-6:hover{
+    border-radius:7px;
+    background:linear-gradient(#2cadf8cf ,#44a5a1c0  ,#3a2cf886 ), url(imge/image6.jpg); 
+    background-size:cover; 
+}
+/* END  Showcase Section  */
+
+
+
+/* START Contact Section  */
+.Showcase-Section{
+    background:linear-gradient(#152e68db ,#152241db  ,#030405db ), url(imge/contactbg.png);
+    background-repeat:no-repeat;
+    text-align:center;
+    background-size: cover;
+    height:650px;
+}
+.Showcase-Section .text h1{
+    color:#fff;
+    font-size:40px;
+    padding-top:60px;
+}
+.Showcase-Section .text p{
+    color:#fff;
+    padding-top:15px;
+}
+.Showcase-Section form{
+    color:#fff;
+    padding-top:30px;
+}
+.Showcase-Section form #inp1{
+    color:#fff;
+    padding:15px 167px;
+    outline: none;
+    background: transparent;
+    border:solid 2px #979797;
+}
+.Showcase-Section form #inp2{
+    margin-top:10px;
+    color:#fff;
+    padding:15px 167px;
+    outline: none;
+    background: transparent;
+    border:solid 2px #979797;
+}
+.Showcase-Section form #inp3{
+    margin-top:10px;
+    color:#fff;
+    outline: none;
+    background: transparent;
+    border:solid 2px #979797;
+    padding:8px 80px;
+}
+.Showcase-Section form #inp4{
+    padding-right:100px;
+    margin:10px;
+}
+.Showcase-Section form #inp5{
+    padding:10px 35px;
+    background:transparent;
+    border:solid 2px #42a8ff;
+    outline:none;
+    color:#ffffff;
+    margin-top:17px ;
+    margin-left: 206px;
+    border-radius:3px; 
+}
+/* END Contact Section */
+
+
+
+/* START Footer Section */
+.footer{
+    display:flex;
+}
+.footer #Copy{
+    margin-top:40px;
+    padding-bottom:35px;
+    padding-left:200px;
+    color: #979797;
+    display:inline-block;
+}
+.footer .icons{
+    margin-left:700px;
+}
+.footer .icons img{
+    margin-top:30px;
+    width:40px;
+    display:flex;
+    display: inline-block;
+}
+.footer .icons #ic-1{
+    width:37px;
+}
+.footer .icons #ic-2{ 
+    margin-left:10px;
+}
+.footer .icons #ic-3{ 
+    margin-left:10px;
+}
+.footer .icons #ic-4{ 
+    margin-left:10px;
+}
+/* END  Footer Section */
+   
+
+
+/* Start media screen and (max-width:1287px) and (min-width:1135px) -----------------------------------*/
+@media screen and (max-width:1287px) {
+/* START Header Section */
+.Navbar{
+    display:flex;    
+}
+.Navbar .M1 img{
+    width:90px;
+    margin-left:220px;
+    margin-top:14px;
+}
+.Navbar .M2 p {
+    margin-left:11px;
+    margin-top:28px;
+    font-size:28px;
+    color:#354056;
+}
+/* END Header Section */
+
+
+
+/* START Banner Section */
+.header {
+   background-image:url(imge/headerbg.png);
+   background-repeat:no-repeat;
+   background-size:1280px 800px ;
+   background-position:center;
+   margin-top:15px;
+}
+.header .D1 h1 {
+    text-align:center;
+    color:#fff;
+    font-size:105px;
+    padding-top:192px;
+}
+.header .D1 hr {
+    text-align:center;
+    width:620px;
+    height:2px;
+    margin-left:340px;
+    background-color:#42a8ff;
+    border:none;
+}
+.header .D1 p {
+    text-align:center;
+    margin-top:30px;
+    font-size:21px;
+    color:#fff;
+}
+.header .D1 a{
+    margin-left:560px;
+    margin-top:35px;
+    border:solid 2px #42a8ff ;
+    display:inline-block;
+    padding: 12px 20px;
+    color:#ffffff;
+    font-size:13px;
+    text-decoration: none;  
+}
+/* END Banner Section */
+
+
+
+/* START Desing Section */
+.Banner-Section{
+    background-color:#f6f9f9;
+    padding-bottom:80px;
+}
+.Banner-Section .E1 h1{
+    color:#353f55;
+    text-align:center;
+    margin-left:140px;
+    padding-top:50px;
+    width:950px;
+}
+.Banner-Section .E2 p{
+    color:#9e9e9e;
+    text-align:center;
+    margin-left:140px;
+    margin-top:29px;
+    width:950px;
+}
+/* END Desing Section */
+
+
+
+/* START Feares Section */
+.Desing-Section{
+    display: flex;
+    margin-left:125px;
+    margin-top:60px;
+    padding-bottom:60px;
+}
+.Desing-Section .lan {
+    width:300px;
+    margin-left:23px;
+}
+.Desing-Section .lan img{
+    border-radius:8px;
+    width:78px;
+    margin-left:107px;
+}
+.Desing-Section .lan h3{
+    text-align: center;
+    margin-top:17px;
+    color:#2b354b;
+} 
+.Desing-Section .lan p{
+    text-align: center;
+    margin-top:12px;
+    color:#9c9c9c;
+} 
+/* END Feares Section */
+
+
+
+/* START Showcase Section  */
+.Feares-Section{
+    background-color:#f6f9f9;
+    padding-bottom:100px;
+}
+.Feares-Section .tex{
+    text-align:center;
+    padding-top:66px;
+    padding-bottom:66px;
+}
+.Feares-Section .tex h1{
+    color:#364056;
+    font-size:30px;
+}
+.Feares-Section .tex p{
+    color:#a5a5a5;
+    margin-top:14px;
+}
+.Feares-Section .phot {
+    display:grid;
+    grid-template-columns:auto auto auto;
+    justify-content:center;
+    align-content:center;
+    gap:14px;
+}
+.Feares-Section .phot .img-1{
+    width:330px;
+    height:230px;
+}
+.Feares-Section .phot .img-2{
+    width:330px;
+    height:230px;
+}
+.Feares-Section .phot .img-3{
+    width:330px;
+    height:230px;
+}
+.Feares-Section .phot .img-4{
+    width:330px;
+    height:230px;
+}
+.Feares-Section .phot .img-5{
+    width:330px;
+    height:230px;
+}
+.Feares-Section .phot .img-6{
+    width:330px;
+    height:230px;
+}
+/* END  Showcase Section  */
+
+
+
+/* START Footer Section */
+.footer{
+    display:flex;
+}
+.footer #Copy{
+    margin-top:40px;
+    padding-bottom:35px;
+    padding-left:100px;
+    color: #979797;
+    display:inline-block;
+}
+.footer .icons{
+    margin-left:470px;
+}
+.footer .icons img{
+    margin-top:30px;
+    width:40px;
+    display:flex;
+    display: inline-block;
+}
+.footer .icons #ic-1{
+    width:37px;
+}
+.footer .icons #ic-2{ 
+    margin-left:10px;
+}
+.footer .icons #ic-3{ 
+    margin-left:10px;
+}
+.footer .icons #ic-4{ 
+    margin-left:10px;
+}
+/* END  Footer Section */ 
+}
+/* END media screen and (max-width:1287px) and (min-width:1135px) -----------------------------------*/
+
+
+
+/* Start media screen and (max-width:1136px) and (min-width:1000px) -----------------------------------*/
+@media screen and (max-width:1136px) and {
+    
+/* START Header Section */
+.Navbar .M1 img{
+    width:75px;
+    margin-left:180px;
+    margin-top:12px;
+}
+.Navbar .M2 p {
+    margin-left:10px;
+    margin-top:24px;
+    font-size:23px;
+}
+/* END Header Section */
+
+/* START Banner Section */
+.header {
+   background-size:1160px 770px;
+   margin-top:2px;
+}
+.header .D1 h1 {
+    font-size:80px;
+    padding-top:200px;
+}
+.header .D1 hr {
+    width:570px;
+    height:2px;
+    margin-left:250px;
+}
+.header .D1 p {
+    margin-top:35px;
+    font-size:19px;
+    
+}
+.header .D1 a{
+    margin-left:460px;
+    margin-top:55px;
+    padding: 12px 22px;
+    font-size:10px; 
+}
+/* END Banner Section */
+
+/* START Desing Section */
+.Banner-Section{
+    padding-bottom:60px;
+}
+.Banner-Section .E1 h1{
+    margin-left:111px;
+    padding-top:40px;
+    width:800px;
+}
+.Banner-Section .E2 p{
+    margin-left:112px;
+    margin-top:24px;
+    width:800px;
+}
+/* END Desing Section */
+
+/* START Feares Section */
+.Desing-Section{
+    margin-left:100px;
+    margin-top:40px;
+    padding-bottom:40px;
+}
+.Desing-Section .lan {
+    width:250px;
+    margin-left:20px;
+}
+.Desing-Section .lan img{
+    width:68px;
+    margin-left:100px;
+}
+.Desing-Section .lan h3{
+    margin-top:17px;
+} 
+.Desing-Section .lan p{
+    margin-top:9px;
+    font-size:15px;
+} 
+/* END Feares Section */
+
+/* START Showcase Section  */
+.Feares-Section{
+    padding-bottom:60px;
+}
+.Feares-Section .tex{
+    padding-top:35px;
+    padding-bottom:35px;
+}
+.Feares-Section .tex h1{
+    font-size:27px;
+}
+.Feares-Section .tex p{
+    margin-top:10px;
+}
+.Feares-Section .phot {
+    gap:10px;
+}
+.Feares-Section .phot .img-1{
+    width:290px; height:190px;
+}
+.Feares-Section .phot .img-2{
+    width:290px; height:190px;
+}
+.Feares-Section .phot .img-3{
+    width:290px; height:190px;
+}
+.Feares-Section .phot .img-4{
+    width:290px; height:190px;
+}
+.Feares-Section .phot .img-5{
+    width:290px; height:190px;
+}
+.Feares-Section .phot .img-6{
+    width:290px; height:190px;
+}
+/* END  Showcase Section  */
+
+/* START Contact Section  */
+.Showcase-Section{
+    background-size:cover;
+    height:590px;
+}
+.Showcase-Section .text h1{
+    font-size:36px;
+    padding-top:46px;
+}
+.Showcase-Section .text p{
+    padding-top:12px;
+}
+.Showcase-Section form{
+    padding-top:26px;
+}
+.Showcase-Section form #inp1{
+    padding:14px 160px;
+}
+.Showcase-Section form #inp2{
+    padding:14px 160px;
+}
+.Showcase-Section form #inp3{
+    margin-top:10px;
+    padding:8px 70px;
+}
+.Showcase-Section form #inp5{
+    padding:9px 30px;
+    margin-top:15px ;
+    margin-left:189px;
+}
+/* END Contact Section */
+
+/* START Footer Section */
+.footer #Copy{
+    margin-top:30px;
+    padding-bottom:30px;
+    padding-left:100px;
+}
+.footer .icons{
+    margin-left:300px;
+}
+.footer .icons img{
+    margin-top:20px;
+    width:36px;
+}
+.footer .icons #ic-1{
+    width:35px;
+}
+/* END  Footer Section */
+}
+
+/* END media screen and (max-width:1136px) and (min-width:1000px) -----------------------------------*/
+
+/* Start media screen and (max-width:1024px) -----------------------------------*/
+@media screen and (max-width:1024px){
+    
+/* START Header Section */
+.Navbar {
+    height:1px;
+}
+.Navbar .M1 img{
+    width:68px;
+    margin-left:120px;
+    margin-top:12px;
+}
+.Navbar .M2 p {
+    margin-left:12px;
+    margin-top:22px;
+    font-size:22px;
+}
+/* END Header Section */
+
+/* START Banner Section */
+.header {
+   background-size:999px 650px;
+   margin-top:2px;
+}
+.header .D1 h1 {
+    font-size:75px;
+    padding-top:240px;
+}
+.header .D1 hr {
+    width:480px;
+    height:2px;
+    margin-left:180px;
+}
+.header .D1 p {
+    margin-top:25px;
+    font-size:16px;
+}
+.header .D1 a{
+    margin-left:360px;
+    margin-top:40px;
+    padding: 12px 22px;
+    font-size:10px; 
+}
+/* END Banner Section */
+
+/* START Desing Section */
+.Banner-Section{
+    padding-bottom:30px;
+}
+.Banner-Section .E1 h1{
+    margin-left:19px;
+    padding-top:15px;
+    width:800px;
+}
+.Banner-Section .E2 p{
+    margin-left:29px;
+    margin-top:20px;
+    width:780px;
+}
+/* END Desing Section */
+
+/* START Feares Section */
+.Desing-Section{
+    margin-left:45px;
+    margin-top:28px;
+    padding-bottom:40px;
+}
+.Desing-Section .lan {
+    width:230px;
+    margin-left:18px;
+}
+.Desing-Section .lan img{
+    width:65px;
+    margin-left:72px;
+}
+.Desing-Section .lan h3{
+    margin-top:16px;
+} 
+.Desing-Section .lan p{
+    margin-top:9px;
+    font-size:14px;
+} 
+/* END Feares Section */
+
+/* START Showcase Section  */
+.Feares-Section{
+    padding-bottom:50px;
+}
+.Feares-Section .tex{
+    padding-top:28px;
+    padding-bottom:28px;
+}
+.Feares-Section .tex h1{
+    font-size:25px;
+}
+.Feares-Section .tex p{
+    margin-top:9px;
+}
+.Feares-Section .phot {
+    gap:8px;
+}
+.Feares-Section .phot .img-1{
+    width:250px; height:150px;
+}
+.Feares-Section .phot .img-2{
+    width:250px; height:150px;
+}
+.Feares-Section .phot .img-3{
+    width:250px; height:150px;
+}
+.Feares-Section .phot .img-4{
+    width:250px; height:150px;
+}
+.Feares-Section .phot .img-5{
+    width:250px; height:150px;
+}
+.Feares-Section .phot .img-6{
+    width:250px; height:150px;
+}
+/* END  Showcase Section  */
+
+/* START Contact Section  */
+.Showcase-Section{
+    background-size:cover;
+    height:580px;
+}
+.Showcase-Section .text h1{
+    font-size:36px;
+    padding-top:46px;
+}
+.Showcase-Section .text p{
+    padding-top:12px;
+}
+.Showcase-Section form{
+    padding-top:26px;
+}
+.Showcase-Section form #inp1{
+    padding:12px 150px;
+}
+.Showcase-Section form #inp2{
+    padding:12px 150px;
+}
+
+.Showcase-Section form #inp3{
+    margin-top:10px;
+    padding:8px 60px;
+}
+.Showcase-Section form #inp4{
+    padding-right:100px;
+    margin:10px;
+}
+.Showcase-Section form #inp5{
+    padding:8px 28px;
+    margin-top:13px ;
+    margin-left:166px;
+}
+/* END Contact Section */
+
+/* START Footer Section */
+.footer #Copy{
+    margin-top:25px;
+    padding-bottom:25px;
+    padding-left:50px;
+    font-size:16px;
+}
+.footer .icons{
+    margin-left:220px;
+}
+.footer .icons img{
+    margin-top:18px;
+    width:34px;
+}
+.footer .icons #ic-1{
+    width:33px;
+}
+/* END  Footer Section */
+
+}
+
+/* END media screen and (max-width:1024px) -----------------------------------*/
+
+/* Start media screen and (max-width:850px) -----------------------------------*/
+@media screen and (max-width:850px) ){
+
+/* START Header Section */
+.Navbar {
+    height:2px;
+}
+.Navbar .M1 img{
+    width:68px;
+    margin-left:110px;
+    margin-top:9px;
+}
+.Navbar .M2 p {
+    margin-left:10px;
+    margin-top:18px;
+    font-size:25px;
+}
+/* END Header Section */
+
+/* START Banner Section */
+.header {
+   background-size:840px 625px;
+   margin-top:2px;
+}
+.header .D1 h1 {
+    font-size:76px;
+    padding-top:250px;
+}
+.header .D1 hr {
+    width:460px;
+    height:2px;
+    margin-left:140px;
+}
+.header .D1 p {
+    margin-top:25px;
+    font-size:14px;
+}
+.header .D1 a{
+    margin-left:310px;
+    margin-top:38px;
+    padding: 10px 20px;
+    font-size:10px; 
+}
+/* END Banner Section */
+
+/* START Desing Section */
+.Banner-Section{
+    padding-bottom:30px;
+}
+.Banner-Section .E1 h1{
+    margin-left:150px;
+    padding-top:16px;
+    width:500px;
+}
+.Banner-Section .E2 p{
+    margin-left:130px;
+    margin-top:20px;
+    width:550px;
+}
+/* END Desing Section */
+
+/* START Feares Section */
+.Desing-Section{
+    margin-left:50px;
+    margin-top:30px;
+    padding-bottom:30px;
+}
+.Desing-Section .lan {
+    width:210px;
+    margin-left:14px;
+}
+.Desing-Section .lan img{
+    width:64px;
+    margin-left:70px;
+}
+.Desing-Section .lan h3{
+    margin-top:16px;
+    font-size:16px;
+} 
+.Desing-Section .lan p{
+    margin-top:9px;
+    font-size:12px;
+} 
+/* END Feares Section */
+
+/* START Showcase Section  */
+.Feares-Section{
+    padding-bottom:50px;
+}
+.Feares-Section .tex{
+    padding-top:28px;
+    padding-bottom:28px;
+}
+.Feares-Section .tex h1{
+    font-size:26px;
+}
+.Feares-Section .tex p{
+    margin-top:10px;
+}
+.Feares-Section .phot {
+    gap:18px;
+    grid-template-columns: auto auto;
+}
+.Feares-Section .phot .img-1{
+    width:280px; height:180px;
+}
+.Feares-Section .phot .img-2{
+    width:280px; height:180px;
+}
+.Feares-Section .phot .img-3{
+    width:280px; height:180px;
+}
+.Feares-Section .phot .img-4{
+    width:280px; height:180px;
+}
+.Feares-Section .phot .img-5{
+    width:280px; height:180px;
+}
+.Feares-Section .phot .img-6{
+    width:280px; height:180px;
+}
+/* END  Showcase Section  */
+
+/* START Contact Section  */
+.Showcase-Section{
+    background-size:cover;
+    height:580px;
+}
+.Showcase-Section .text h1{
+    font-size:36px;
+    padding-top:46px;
+}
+.Showcase-Section .text p{
+    padding-top:12px;
+}
+.Showcase-Section form{
+    padding-top:26px;
+}
+.Showcase-Section form #inp1{
+    padding:12px 150px;
+}
+.Showcase-Section form #inp2{
+    padding:12px 150px;
+}
+
+.Showcase-Section form #inp3{
+    margin-top:10px;
+    padding:8px 60px;
+}
+.Showcase-Section form #inp4{
+    padding-right:100px;
+    margin:10px;
+}
+.Showcase-Section form #inp5{
+    padding:8px 28px;
+    margin-top:13px ;
+    margin-left:166px;
+}
+/* END Contact Section */
+
+/* START Footer Section */
+.footer #Copy{
+    margin-top:25px;
+    padding-bottom:25px;
+    padding-left:30px;
+    font-size:13px;
+}
+.footer .icons{
+    margin-left:220px;
+}
+.footer .icons img{
+    margin-top:18px;
+    width:30px;
+}
+.footer .icons #ic-1{
+    width:33px;
+}
+/* END  Footer Section */
+}
+/* END media screen and (max-width:850px) and (min-width:750px)  -----------------------------------*/
+
+
+/* Start media screen and (max-width:750px) and (min-width:650px) -----------------------------------*/
+@media screen and (max-width:730px) and (min-width:600px){
+
+/* START Header Section */
+.Navbar {
+    height:2px;
+}
+.Navbar .M1 img{
+    width:68px;
+    margin-left:110px;
+    margin-top:9px;
+}
+.Navbar .M2 p {
+    margin-left:10px;
+    margin-top:18px;
+    font-size:25px;
+}
+/* END Header Section */
+
+/* START Banner Section */
+.header {
+   background-size:840px 625px;
+   margin-top:2px;
+}
+.header .D1 h1 {
+    font-size:76px;
+    padding-top:250px;
+}
+.header .D1 hr {
+    width:460px;
+    height:2px;
+    margin-left:140px;
+}
+.header .D1 p {
+    margin-top:25px;
+    font-size:14px;
+}
+.header .D1 a{
+    margin-left:310px;
+    margin-top:38px;
+    padding: 10px 20px;
+    font-size:10px; 
+}
+/* END Banner Section */
+
+/* START Desing Section */
+.Banner-Section{
+    padding-bottom:30px;
+}
+.Banner-Section .E1 h1{
+    margin-left:150px;
+    padding-top:16px;
+    width:500px;
+}
+.Banner-Section .E2 p{
+    margin-left:130px;
+    margin-top:20px;
+    width:550px;
+}
+/* END Desing Section */
+
+/* START Feares Section */
+.Desing-Section{
+    margin-left:50px;
+    margin-top:30px;
+    padding-bottom:30px;
+}
+.Desing-Section .lan {
+    width:210px;
+    margin-left:14px;
+}
+.Desing-Section .lan img{
+    width:64px;
+    margin-left:70px;
+}
+.Desing-Section .lan h3{
+    margin-top:16px;
+    font-size:16px;
+} 
+.Desing-Section .lan p{
+    margin-top:9px;
+    font-size:12px;
+} 
+/* END Feares Section */
+
+/* START Showcase Section  */
+.Feares-Section{
+    padding-bottom:50px;
+}
+.Feares-Section .tex{
+    padding-top:28px;
+    padding-bottom:28px;
+}
+.Feares-Section .tex h1{
+    font-size:26px;
+}
+.Feares-Section .tex p{
+    margin-top:10px;
+}
+.Feares-Section .phot {
+    gap:18px;
+    grid-template-columns: auto auto;
+}
+.Feares-Section .phot .img-1{
+    width:280px; height:180px;
+}
+.Feares-Section .phot .img-2{
+    width:280px; height:180px;
+}
+.Feares-Section .phot .img-3{
+    width:280px; height:180px;
+}
+.Feares-Section .phot .img-4{
+    width:280px; height:180px;
+}
+.Feares-Section .phot .img-5{
+    width:280px; height:180px;
+}
+.Feares-Section .phot .img-6{
+    width:280px; height:180px;
+}
+/* END  Showcase Section  */
+
+/* START Contact Section  */
+.Showcase-Section{
+    background-size:cover;
+    height:580px;
+}
+.Showcase-Section .text h1{
+    font-size:36px;
+    padding-top:46px;
+}
+.Showcase-Section .text p{
+    padding-top:12px;
+}
+.Showcase-Section form{
+    padding-top:26px;
+}
+.Showcase-Section form #inp1{
+    padding:12px 150px;
+}
+.Showcase-Section form #inp2{
+    padding:12px 150px;
+}
+
+.Showcase-Section form #inp3{
+    margin-top:10px;
+    padding:8px 60px;
+}
+.Showcase-Section form #inp4{
+    padding-right:100px;
+    margin:10px;
+}
+.Showcase-Section form #inp5{
+    padding:8px 28px;
+    margin-top:13px ;
+    margin-left:166px;
+}
+/* END Contact Section */
+
+/* START Footer Section */
+.footer #Copy{
+    margin-top:25px;
+    padding-bottom:25px;
+    padding-left:50px;
+    font-size:16px;
+}
+.footer .icons{
+    margin-left:220px;
+}
+.footer .icons img{
+    margin-top:18px;
+    width:34px;
+}
+.footer .icons #ic-1{
+    width:33px;
+}
+/* END  Footer Section */
+}
+/* END media screen and (max-width:750px) and (min-width:650px)  -----------------------------------*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
